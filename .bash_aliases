@@ -17,3 +17,4 @@ gqrx-tunnel() {
   fi
 }
 
+alias reload='source ~/.bashrc'
